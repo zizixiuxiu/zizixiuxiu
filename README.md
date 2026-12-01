@@ -12,15 +12,6 @@ Chongqing, China · B.Eng. in Intelligent Science & Technology, Chongqing Instit
 
 ---
 
-### Engineering Principle
-
-> *“把繁琐重复交给机器，把复核与拍板留给一线。”*
-> *Machines handle repetition; humans own the call.*
-
-I build production AI Agents, industrial manufacturing ontologies, deterministic verification gates, and zero-dependency shop-floor systems that workers actually adopt without training.
-
----
-
 ### Selected Production Systems
 
 | System | Architecture & Core Stack | Verified Outcome |
