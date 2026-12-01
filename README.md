@@ -38,7 +38,6 @@
 
 - **在线作品集与 A4 简历：** [https://zizixiuxiu.github.io](https://zizixiuxiu.github.io)
 - **邮箱：** [2165254976@qq.com](mailto:2165254976@qq.com)
-- **微信：** `xm321_lz`
 
 ---
 
@@ -72,4 +71,3 @@ Chongqing, China · B.Eng. in Intelligent Science & Technology, Chongqing Instit
 
 - **Portfolio & Printable Resume:** [https://zizixiuxiu.github.io](https://zizixiuxiu.github.io)
 - **Email:** [2165254976@qq.com](mailto:2165254976@qq.com)
-- **WeChat:** `xm321_lz`
